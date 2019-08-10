@@ -1,4 +1,4 @@
-Doodle Jump.
+A replica of Doodle Jump
 
 Uses:
 * [SDL](https://www.libsdl.org)
