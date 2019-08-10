@@ -1,10 +1,8 @@
 A replica of Doodle Jump
 
+![](https://github.com/AlexTemnyakov/Doodle-Jump/blob/master/screenshots/1.jpg?raw=true)
 
-# Screenshots
-![1](screenshots/1.jpg)
-
-![2](screenshots/2.jpg)
+![](https://github.com/AlexTemnyakov/Doodle-Jump/blob/master/screenshots/2.jpg?raw=true)
 
 Uses:
 * [SDL](https://www.libsdl.org)
